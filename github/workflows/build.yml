@@ -1,0 +1,33 @@
+school-schedule-widget/
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── build.gradle.kts
+├── settings.gradle.kts
+├── gradle.properties
+├── app/
+│   ├── build.gradle.kts
+│   ├── proguard-rules.pro
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           ├── java/com/example/schedulewidget/
+│           │   ├── MainActivity.kt
+│           │   ├── ScheduleRepository.kt
+│           │   ├── ScheduleEngine.kt
+│           │   ├── ScheduleWidgetProvider.kt
+│           │   └── WidgetAlarmScheduler.kt
+│           └── res/
+│               ├── values/
+│               │   ├── colors.xml
+│               │   ├── strings.xml
+│               │   └── styles.xml
+│               ├── drawable/
+│               │   ├── widget_bg.xml
+│               │   └── widget_pill_purple.xml
+│               ├── xml/
+│               │   └── schedule_widget_info.xml
+│               └── layout/
+│                   ├── activity_main.xml
+│                   ├── item_lesson.xml
+│                   └── widget_schedule.xml
